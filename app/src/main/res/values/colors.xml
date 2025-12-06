@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="light_gray">#F5F5F5</color>
+    <color name="dark_gray">#888888</color>
+
+    <color name="primary">#456E87</color>
+    <color name="primary_variant">#244254</color>
+    <color name="secondary">#7FA6BC</color>
+    <!-- 训练类型颜色 -->
+    <color name="type_jogging">#4CAF50</color> <!-- Green -->
+    <color name="type_tempo">#FFEB3B</color>   <!-- Yellow -->
+    <color name="type_interval">#9C27B0</color> <!-- Purple -->
+    <color name="type_rest">#9E9E9E</color>     <!-- Gray -->
+
+    <color name="race_red">#FF5252</color>
+</resources>

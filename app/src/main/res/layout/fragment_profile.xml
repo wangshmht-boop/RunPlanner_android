@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="vertical" android:padding="32dp" android:layout_width="match_parent" android:layout_height="match_parent">
+
+    <TextView android:text="@string/profile_title" android:textSize="32sp" android:layout_marginBottom="32dp" android:layout_gravity="center_horizontal" android:layout_width="wrap_content" android:layout_height="wrap_content"/>
+
+    <EditText android:id="@+id/et_profile_name" android:hint="@string/username" android:layout_marginBottom="16dp" android:layout_width="match_parent" android:layout_height="wrap_content"/>
+    <EditText android:id="@+id/et_profile_age" android:hint="@string/age" android:inputType="number" android:layout_marginBottom="16dp" android:layout_width="match_parent" android:layout_height="wrap_content"/>
+    <EditText android:id="@+id/et_profile_weight" android:hint="@string/weight" android:inputType="numberDecimal" android:layout_marginBottom="32dp" android:layout_width="match_parent" android:layout_height="wrap_content"/>
+
+    <Button android:id="@+id/btn_save_profile" android:text="@string/update_profile" android:layout_width="match_parent" android:layout_height="wrap_content"/>
+</LinearLayout>

@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="vertical"
+    android:gravity="center_horizontal"
+    android:padding="2dp"
+    android:layout_width="match_parent"
+    android:layout_height="60dp"> <!-- 固定高度确保网格整齐 -->
+
+    <TextView
+        android:id="@+id/tv_day_num"
+        android:text="1"
+        android:textSize="14sp"
+        android:textStyle="bold"
+        android:textColor="@color/black"
+        android:gravity="center"
+        android:layout_marginTop="6dp"
+        android:layout_width="28dp"
+        android:layout_height="28dp"/>
+
+    <!-- 指示器容器：并排显示旗帜和圆点 -->
+    <LinearLayout
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="center"
+        android:layout_marginTop="2dp">
+
+        <ImageView
+            android:id="@+id/iv_race_flag"
+            android:layout_width="12dp"
+            android:layout_height="12dp"
+            android:src="@drawable/ic_flag"
+            android:visibility="gone"
+            android:layout_marginEnd="4dp"
+            app:tint="@color/race_red"
+            xmlns:app="http://schemas.android.com/apk/res-auto"/>
+
+        <View
+            android:id="@+id/view_dot"
+            android:layout_width="6dp"
+            android:layout_height="6dp"
+            android:background="@drawable/shape_circle_dot"
+            android:visibility="gone"/>
+
+    </LinearLayout>
+
+</LinearLayout>

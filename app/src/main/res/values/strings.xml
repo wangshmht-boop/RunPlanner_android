@@ -1,0 +1,42 @@
+<resources>
+    <string name="app_name">Run Planner</string>
+    <string name="hello_user">Hello, %1$s</string>
+    <string name="guest">Guest</string>
+    <string name="nav_home">Home</string>
+    <string name="nav_plan">Calendar</string>
+    <string name="nav_profile">Profile</string>
+
+    <string name="create_plan">Create Weekly Plan</string>
+    <string name="create_log">Add Today\'s Log</string>
+    <string name="no_plan_hint">No plan for this week. Create one now!</string>
+
+    <string name="type_jogging">Jogging</string>
+    <string name="type_tempo">Tempo</string>
+    <string name="type_interval">Interval</string>
+    <string name="type_rest">Rest</string>
+
+    <string name="label_distance">Distance (km)</string>
+    <string name="label_pace">Pace (min/km)</string>
+    <string name="label_sets">Sets</string>
+    <string name="label_rest_time">Rest Time (sec)</string>
+    <string name="label_hr">Avg Heart Rate (bpm)</string>
+    <string name="label_fatigue">Fatigue (0-10)</string>
+    <string name="label_notes">Notes</string>
+
+    <string name="save">Save</string>
+    <string name="cancel">Cancel</string>
+    <string name="delete">Delete</string>
+    <string name="edit">Edit</string>
+
+    <string name="race_day">Race Day</string>
+    <string name="set_race">Set as Race Day</string>
+    <string name="race_name">Race Name</string>
+    <string name="goal_time">Goal Time (HH:MM)</string>
+
+    <string name="upload_image">Upload Image</string>
+    <string name="profile_title">Profile</string>
+    <string name="username">Username</string>
+    <string name="age">Age</string>
+    <string name="weight">Weight (kg)</string>
+    <string name="update_profile">Update Profile</string>
+</resources>
